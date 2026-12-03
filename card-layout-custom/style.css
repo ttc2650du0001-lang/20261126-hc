@@ -1,0 +1,400 @@
+@charset "UTF-8";
+ 
+/* ====================
+基本設定
+==================== */
+ 
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+ 
+/* ====================
+全体スタイル
+==================== */
+ 
+body {
+color: #36566d;
+background: linear-gradient(
+  180deg,
+  #eaf6fa,
+  #d3e8f2,
+  #edf0fa
+);
+font-family: "Helvetica Neue", Arial, sans-serif;
+}
+ 
+/* ====================
+ヘッダー
+==================== */
+ 
+header {
+ background:
+  linear-gradient(
+   135deg,
+   rgba(225, 245, 247, 0.8),
+   rgba(157, 199, 220, 0.8),
+   rgba(183, 185, 223, 0.8)
+  ),
+  url("140726157638.jpg") center / cover no-repeat;
+ 
+ padding: 0 0 80px;
+ text-align: center;
+ width: 100%;
+}
+ 
+ 
+/* ロゴ */
+.logo {
+background-color: rgba(255, 255, 255, 0.7);
+padding: 20px 0;
+font-size: 36px;
+font-family: Georgia, serif;
+font-weight: normal;
+letter-spacing: 12px;
+color: #53798f;
+margin-bottom: 80px;
+}
+ 
+/* コピー全体 */
+.copy {
+max-width: 1200px;
+margin: 0 auto;
+}
+ 
+/* コピー見出し */
+.copy h1 {
+font-size: 56px;
+font-family: Georgia, serif;
+font-weight: normal;
+color: #fff;
+letter-spacing: 4px;
+margin-bottom: 32px;
+line-height: 1.4;
+}
+ 
+/* コピー本文 */
+.copy p {
+font-size: 16px;
+color: #fff;
+line-height: 1.75;
+margin-bottom: 5px;
+letter-spacing: 2px;
+}
+ 
+/* ====================
+メインセクション
+==================== */
+ 
+section {
+max-width: 1200px;
+margin: 150px auto;
+}
+ 
+/* セクション見出し */
+section h2 {
+text-align: center;
+margin-bottom: 40px;
+}
+ 
+/* セクション補足ラベル */
+.section-label {
+font-size: 14px;
+color: #608aa1;
+letter-spacing: 4px;
+margin-bottom: 15px;
+display: block;
+}
+ 
+/* セクションタイトル */
+.section-title {
+font-size: 28px;
+font-weight: bold;
+color: #36566d;
+}
+ 
+/* ====================
+ボタン
+==================== */
+ 
+.btn-detail {
+border: 1px solid #8bb1c6;
+background-color: rgba(255, 255, 255, 0.5);
+color: #53798f;
+display: block;
+width: 180px;
+height: 50px;
+margin: 40px auto 0;
+border-radius: 30px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+ 
+/* ボタンホバー時 */
+.btn-detail:hover {
+background-color: #8bb1c6;
+color: #fff;
+}
+ 
+/* ====================
+理由カード
+==================== */
+ 
+.reason-cards {
+display: flex;
+gap: 30px;
+margin-bottom: 40px;
+justify-content: center;
+}
+ 
+/* 理由カード本体 */
+.card-reason {
+/* 白を半透明にしてガラス風に */
+background-color: rgba(255, 255, 255, 0.45);
+border: 1px solid #fff;
+box-shadow: 0 5px 15px rgba(83, 121, 143, 0.1);
+ 
+width: 380px;
+min-height: 280px;
+padding: 20px;
+border-radius: 12px;
+ 
+display: flex;
+flex-direction: column;
+gap: 15px;
+align-items: center;
+justify-content: center;
+text-align: center;
+}
+ 
+/* 番号 */
+.card-reason-number {
+font-size: 48px;
+font-family: Georgia, serif;
+font-weight: normal;
+color: #7da7bd;
+}
+ 
+/* 画像を入れるスペース */
+.card-reason-img {
+width: 100%;
+height: 150px;
+object-fit: cover;
+border-radius: 6px;
+}
+ 
+/* 説明文 */
+.card-reason-text {
+font-size: 16px;
+color: #36566d;
+line-height: 1.75;
+}
+ 
+/* 説明文の1行目だけ太字 */
+.card-reason-text p:first-child {
+font-size: 20px;
+font-weight: bold;
+margin-bottom: 5px;
+}
+ 
+/* ====================
+機能カード
+==================== */
+ 
+.func-cards {
+display: flex;
+flex-wrap: wrap;
+gap: 50px 30px;
+margin-bottom: 40px;
+justify-content: center;
+}
+ 
+/* 機能カード共通 */
+.card-func {
+background-color: rgba(255, 255, 255, 0.45);
+border: 1px solid #fff;
+border-radius: 12px;
+box-shadow: 0 5px 15px rgba(83, 121, 143, 0.1);
+ 
+display: flex;
+gap: 30px;
+align-items: center;
+}
+ 
+/* 大サイズカード */
+.card-func.large {
+width: 565px;
+padding: 30px 40px;
+}
+ 
+/* 小サイズカード */
+.card-func.small {
+width: 366px;
+padding: 30px;
+}
+ 
+/* アイコン */
+.card-func-icon {
+width: 130px;
+height: 130px;
+object-fit: cover;
+border-radius: 50%;
+border: 3px solid rgba(255, 255, 255, 0.7);
+}
+ 
+/* 小カード用アイコン */
+.card-func.small .card-func-icon {
+width: 100px;
+height: 100px;
+}
+ 
+/* テキスト領域 */
+.card-func-text {
+flex: 1;
+}
+ 
+/* 機能タイトル */
+.card-func-text h3 {
+font-size: 20px;
+color: #53798f;
+font-weight: bold;
+margin-bottom: 18px;
+}
+ 
+/* 機能説明 */
+.card-func-text p {
+font-size: 16px;
+color: #36566d;
+line-height: 1.75;
+}
+ 
+/* ====================
+企業ロゴ
+==================== */
+ 
+.logo-corp-cards {
+background-color: rgba(255, 255, 255, 0.4);
+border: 1px solid #fff;
+border-radius: 12px;
+padding: 60px;
+ 
+display: flex;
+flex-wrap: wrap;
+gap: 20px 0;
+justify-content: space-between;
+margin-bottom: 40px;
+}
+ 
+/* ロゴカード */
+.card-logo {
+width: 156px;
+height: 60px;
+object-fit: cover;
+border-radius: 4px;
+}
+ 
+/* ====================
+採用カード
+==================== */
+ 
+.recruit-cards {
+display: flex;
+gap: 30px;
+margin-bottom: 40px;
+justify-content: center;
+}
+ 
+/* 採用カード本体 */
+.card-recruit {
+width: 380px;
+background-color: rgba(255, 255, 255, 0.45);
+border: 1px solid #fff;
+border-radius: 12px;
+box-shadow: 0 5px 15px rgba(83, 121, 143, 0.1);
+overflow: hidden;
+ 
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+ 
+/* 採用画像 */
+.card-recruit-img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+}
+ 
+/* 採用情報コンテンツ */
+.card-recruit-content {
+display: flex;
+flex-direction: column;
+gap: 5px;
+padding: 0 20px 25px;
+}
+ 
+/* 求人タイトル */
+.card-recruit-title {
+font-size: 20px;
+color: #53798f;
+font-weight: bold;
+line-height: 1.4;
+min-height: 62px;
+display: flex;
+align-items: center;
+}
+ 
+/* 会社名 */
+.card-recruit-company {
+font-size: 16px;
+color: #36566d;
+font-weight: bold;
+min-height: 28px;
+display: flex;
+align-items: center;
+}
+ 
+/* 募集詳細 */
+.card-recruit-info {
+display: flex;
+flex-wrap: wrap;
+gap: 10px 0;
+font-size: 14px;
+margin-top: 10px;
+padding-top: 15px;
+border-top: 1px solid #c5dce8;
+}
+ 
+/* 項目名 */
+.card-recruit-info dt {
+width: 6em;
+font-weight: normal;
+color: #608aa1;
+}
+ 
+/* 項目内容 */
+.card-recruit-info dd {
+width: calc(100% - 6em);
+font-weight: bold;
+color: #36566d;
+}
+ 
+/* ====================
+フッター
+==================== */
+ 
+footer {
+background: linear-gradient(
+  135deg,
+  #7da7bd,
+  #a5b6d4
+);
+color: #fff;
+text-align: center;
+padding: 40px 20px;
+font-size: 14px;
+letter-spacing: 2px;
+}
